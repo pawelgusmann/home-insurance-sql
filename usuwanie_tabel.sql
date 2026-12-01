@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS Platnosci_odszkodowan;
+DROP TABLE IF EXISTS Zgloszenia_szkod;
+DROP TABLE IF EXISTS Platnosci_skladek;
+DROP TABLE IF EXISTS Polisy;
+DROP TABLE IF EXISTS Miesz_Wyp;
+DROP TABLE IF EXISTS Wyposazenie;
+DROP TABLE IF EXISTS Mieszkania;
+DROP TABLE IF EXISTS Wlasciciele;
+DROP TABLE IF EXISTS Agenci;
+DROP TABLE IF EXISTS Typy_polis;
